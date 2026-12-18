@@ -11,9 +11,39 @@ To write a Python program that defines a function which accepts two values and r
 5. Call the `result` function with the user-provided values.
 
 ## 🧾 Program
+```python
+def result(a, b):
+    mod = a % b
+    print("Modulo:", mod)
 
-Add code Here
+num1 = int(input("Enter first number: "))
+num2 = int(input("Enter second number: "))
+
+result(num1, num2)
+```
+
+# Built-in Functions -Binary Conversion Using Built-in Functions in Python
+
+## 🎯 Aim
+To write a Python program to convert the number **16** into its **binary representation** using built-in Python functions.
+
+## 🧠 Algorithm
+1. Assign the value `16` to a variable `a`.
+2. Use the built-in `bin()` function to convert the number to binary.
+3. Print the result.
+
+## 🧾 Program
+```python
+a = 16
+b = bin(a)
+print("Binary representation of", a, "is:", b)
+```
 
 ## Output
+```text
+Binary representation of 16 is: 0b10000
+```
 
 ## Result
+Thus, the Python program to convert the number `16` into its binary representation using the built-in `bin()` function has been executed successfully, and the output was verified.
+
